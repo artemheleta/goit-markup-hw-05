@@ -1,0 +1,61 @@
+.footer {
+  background-color: #2e2f42;
+}
+
+.footer-container {
+  display: flex;
+}
+
+.footer-logo {
+  font-family: 'Raleway', sans-serif;
+  display: inline-block;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #f4f4fd;
+  text-decoration: none;
+}
+
+.footer-slogan {
+  color: #f4f4fd;
+  max-width: 264px;
+  margin-top: 16px;
+}
+
+.footer-left {
+  margin-right: 120px;
+}
+
+.footer-socials-title {
+  color: #fff;
+  font-weight: 500;
+}
+
+.footer-icon-link {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  border-radius: 40px;
+  width: 40px;
+  height: 40px;
+  background: #4d5ae5;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.footer-icon {
+  color: #f4f4fd;
+}
+
+.footer-icon-link:hover,
+.footer-icon-link:focus {
+  background-color: #31d0aa;
+}
+
+.footer-socials-list {
+  display: flex;
+  gap: 16px;
+  padding: 0;
+  margin-top: 16px;
+}
