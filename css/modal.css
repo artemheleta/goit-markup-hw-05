@@ -243,6 +243,8 @@
   background-color: #4d5ae5;
   outline: transparent;
   border: transparent;
+  letter-spacing: 0.04em;
+  cursor: pointer;
 
   margin: 0 auto;
 
